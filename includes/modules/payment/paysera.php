@@ -21,7 +21,7 @@
             }
             require_once $libwebtopay_dir;
 
-            $this->form_action_url = 'https://www.mokejimai.lt/pay/';
+            $this->form_action_url = 'https://www.paysera.com/pay/';
 		}
 
 
